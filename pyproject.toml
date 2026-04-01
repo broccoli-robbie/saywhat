@@ -1,0 +1,7 @@
+[project]
+name = "saywhat"
+version = "0.1.0"
+description = "A CLI tool that displays a random quote with it's author"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["requests>=2.28"]
