@@ -33,3 +33,5 @@ $ uv run quotecli
 "If you want to lift yourself up, lift up someone else."
   — Booker T. Washington
 ```
+
+>Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/)

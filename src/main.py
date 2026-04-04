@@ -12,9 +12,9 @@ def main():
     parser.add_argument(
         "command",
         nargs="?",
-        choices=["qotd"],
+        choices=["today"],
         default=None,
-        help='Use "qotd" to get the quote of the day',
+        help='Use "today" to get the quote of the day',
     )
     args = parser.parse_args()
 
@@ -24,7 +24,7 @@ def main():
         else:
             data = get_random_quote()
 
-        print(f"'{data['quote']}'\n - {data['author']}")
+        print(f"'{data['q']}'\n - {data['a']}")
     except Exception as err:
         print(f"Error: Could not fetch quote - {err}", file=sys.stderr)
         sys.exit(1)
