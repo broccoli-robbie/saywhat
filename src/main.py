@@ -19,7 +19,7 @@ def main():
     args = parser.parse_args()
 
     try:
-        if args.command == "qotd":
+        if args.command == "today":
             data = get_quote_of_the_day()
         else:
             data = get_random_quote()
