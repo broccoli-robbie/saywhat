@@ -18,7 +18,7 @@ uv run saywhat
 
 ```bash
 # Get the Quote Of The Day
-uv run saywhat qotd
+uv run saywhat today
 ```
 
 ```bash
