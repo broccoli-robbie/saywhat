@@ -1,6 +1,6 @@
 # SayWhat CLI Quote
 
-A CLI tool written in Python that prints random quotes citing the author. This is my first project from scratch so here there be dragons.
+A simple CLI tool written in Python that prints random quotes citing the author. This is my first project from scratch so here there be dragons.
 
 ## Installation
 
@@ -29,9 +29,9 @@ uv run saywhat --help
 ## Example
 
 ```
-$ uv run quotecli
-"If you want to lift yourself up, lift up someone else."
-  — Booker T. Washington
+$ uv run saywhat
+"For the things we have to learn before we can do them, we learn by doing them."
+  — Aristotle
 ```
 
 >Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/)
