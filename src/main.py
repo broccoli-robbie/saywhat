@@ -1,6 +1,8 @@
 import argparse
 import sys
 
+from requests import RequestException
+
 from api import get_quote_of_the_day, get_random_quote
 
 
@@ -25,7 +27,7 @@ def main():
             data = get_random_quote()
 
         print(f"'{data['q']}'\n - {data['a']}")
-    except Exception as err:
+    except RequestException as err:
         print(f"Error: Could not fetch quote - {err}", file=sys.stderr)
         sys.exit(1)
 
