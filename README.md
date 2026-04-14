@@ -12,12 +12,12 @@ uv sync
 ## Usage
 
 ```bash
-# Get a random quote
+# Get random quote
 uv run saywhat
 ```
 
 ```bash
-# Get the Quote Of The Day
+# Get today's quote
 uv run saywhat today
 ```
 
