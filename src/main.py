@@ -2,8 +2,7 @@ import argparse
 import sys
 
 from requests import RequestException
-
-from api import get_quote_of_the_day, get_random_quote
+from api import get_today, get_random
 
 
 def main():
@@ -22,9 +21,9 @@ def main():
 
     try:
         if args.command == "today":
-            data = get_quote_of_the_day()
+            data = get_today()
         else:
-            data = get_random_quote()
+            data = get_random()
 
         print(f"'{data['q']}'\n - {data['a']}")
     except RequestException as err:
