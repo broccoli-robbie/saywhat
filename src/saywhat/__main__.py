@@ -2,7 +2,7 @@ import argparse
 import sys
 
 from requests import RequestException
-from api import get_today, get_random
+from .api import get_today, get_random
 
 
 def main():
