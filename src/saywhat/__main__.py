@@ -2,6 +2,11 @@ import argparse
 import sys
 
 from requests import RequestException
+
+from rich import box
+from rich.console import Console
+from rich.panel import Panel
+
 from .api import get_today, get_random
 
 
@@ -18,6 +23,7 @@ def main():
         help='Use "today" to get the quote of the day',
     )
     args = parser.parse_args()
+    console = Console()
 
     try:
         if args.command == "today":
@@ -25,7 +31,15 @@ def main():
         else:
             data = get_random()
 
-        print(f"'{data['q']}'\n - {data['a']}")
+        quote = data["q"]
+        author = data["a"]
+        console.print(
+            Panel(
+                f"[yellow]'{quote}'[/yellow]\n\n- [blue]{author}[/blue]",
+                box=box.ASCII,
+                expand=False,
+            )
+        )
     except RequestException as err:
         print(f"Error: Could not fetch quote - {err}", file=sys.stderr)
         sys.exit(1)

@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "A CLI tool that displays a random quote with its author"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = ["requests>=2.28"]
+dependencies = ["requests>=2.28", "rich"]
 
 [project.scripts]
 saywhat = "saywhat.__main__:main"
